@@ -1,0 +1,6 @@
+{
+  "name": "INTEC VIETNAM HOLDINGS - Gia Công & Phân Phối Đá Cao Cấp",
+  "description": "Nhà phân phối độc quyền Caesarstone Quartz, đá nung kết Porcelain, Lioli, Slate Lite và ván gỗ Egger tại Việt Nam. Xưởng gia công chuẩn Nhật Bản.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

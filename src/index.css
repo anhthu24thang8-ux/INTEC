@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-sans: 'Be Vietnam Pro', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-display: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+    --font-serif: 'Playfair Display', Georgia, Cambria, serif;
+    --color-canvas: #FAF8F5;
+    --color-ink: #1E1E1E;
+    --color-stone-muted: #8A8580;
+    --color-ivh-primary: #1F4D3A;
+    --color-quartz-accent: #B8A99A;
+    --color-porcelain-accent: #7D8A96;
+    --color-lioli-accent: #8C6B4F;
+    --color-slatelite-accent: #5E6266;
+    --color-egger-accent: #9A7B5B;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    background-color: #FAF8F5;
+    color: #1E1E1E;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* Accessible keyboard focus indicators (WCAG AA) */
+  :focus-visible {
+    outline: 2px solid #1F4D3A;
+    outline-offset: 2px;
+  }
+}
+
+.font-display-arch {
+  font-family: 'Montserrat', 'Be Vietnam Pro', sans-serif;
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.font-sans-clean {
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+/* Gentle Ken Burns ambient hero motion when prefers-reduced-motion is not set */
+@keyframes ivh-hero-drift {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.06);
+  }
+}
+
+.ivh-hero-drift {
+  animation: ivh-hero-drift 12s ease-out alternate infinite;
+}
+
+/* Before / After & Split Compare Slider styles */
+.slider-thumb::-webkit-slider-thumb {
+  appearance: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+  background: #FAF8F5;
+  border: 2px solid #1F4D3A;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  cursor: ew-resize;
+}
+
+.slider-thumb::-moz-range-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 0;
+  background: #FAF8F5;
+  border: 2px solid #1F4D3A;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  cursor: ew-resize;
+}
+
+/* 3D Profile Flipbook Utilities */
+.perspective-book {
+  perspective: 2200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.book-leaf-front {
+  transform: rotateY(0deg);
+}
+
+.book-leaf-back {
+  transform: rotateY(180deg);
+}
+
+.book-leaf-flipped {
+  transform: rotateY(-180deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ivh-hero-drift {
+    animation: none !important;
+  }
+  .book-leaf-transition,
+  .motion-safe-transition {
+    transition-duration: 0.01ms !important;
+  }
+}
