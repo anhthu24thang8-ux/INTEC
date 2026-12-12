@@ -121,18 +121,16 @@ export const IvhHeader: React.FC<IvhHeaderProps> = ({
           <button
             type="button"
             onClick={() => go('home')}
-            className="text-left whitespace-nowrap shrink-0 cursor-pointer"
+            aria-label="iVH Perfect From Stone - Trang chủ"
+            className="flex items-center shrink-0 cursor-pointer py-1"
           >
-            <span className="font-display-arch text-lg sm:text-xl font-medium tracking-[0.22em] text-[#1E1E1E] block leading-none">
-              IVH
-            </span>
-            <span
-              className={`text-[9px] uppercase tracking-[0.18em] text-[#8A8580] block transition-all ${
-                isScrolled ? 'hidden sm:block mt-0.5' : 'mt-1'
+            <img
+              src="/images/ivh_logo.png"
+              alt="iVH — Perfect From Stone"
+              className={`w-auto object-contain transition-all duration-200 ${
+                isScrolled ? 'h-10 sm:h-11' : 'h-12 sm:h-14'
               }`}
-            >
-              INTEC VIETNAM HOLDINGS
-            </span>
+            />
           </button>
         </div>
 
