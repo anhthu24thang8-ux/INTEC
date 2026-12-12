@@ -1,7 +1,106 @@
-import React, { useState, useEffect } from 'react';
-import { Phone, MapPin, Mail, Network, Shield, Cookie, X } from 'lucide-react';
+import React, { useState, useEffect, useRef } from 'react';
+import { Phone, MapPin, Mail, Network, Shield, Cookie, X, Eye, CalendarDays, BarChart3 } from 'lucide-react';
 import { FIVE_MATERIAL_LINES, IVH_SETTINGS, MaterialLineKey } from '../data/ivhData';
 import { AppViewRoute } from './IvhHeader';
+
+const VISIT_STATS_STORAGE_KEY = 'ivh_visit_stats_v1';
+
+interface VisitStats {
+  dayKey: string;
+  dayCount: number;
+  weekKey: string;
+  weekCount: number;
+  totalCount: number;
+}
+
+let hasRecordedCurrentPageVisit = false;
+
+function getTodayKey(date: Date = new Date()): string {
+  const y = date.getFullYear();
+  const m = String(date.getMonth() + 1).padStart(2, '0');
+  const d = String(date.getDate()).padStart(2, '0');
+  return `${y}-${m}-${d}`;
+}
+
+function getIsoWeekKey(date: Date = new Date()): string {
+  const target = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+  const dayNum = target.getUTCDay() || 7;
+  target.setUTCDate(target.getUTCDate() + 4 - dayNum);
+  const yearStart = new Date(Date.UTC(target.getUTCFullYear(), 0, 1));
+  const weekNo = Math.ceil(((target.getTime() - yearStart.getTime()) / 86400000 + 1) / 7);
+  return `${target.getUTCFullYear()}-W${String(weekNo).padStart(2, '0')}`;
+}
+
+function readVisitStats(): VisitStats {
+  const todayKey = getTodayKey();
+  const weekKey = getIsoWeekKey();
+  try {
+    const raw = window.localStorage.getItem(VISIT_STATS_STORAGE_KEY);
+    if (!raw) {
+      return { dayKey: todayKey, dayCount: 0, weekKey, weekCount: 0, totalCount: 0 };
+    }
+    const parsed = JSON.parse(raw) as Partial<VisitStats>;
+    return {
+      dayKey: todayKey,
+      dayCount: parsed.dayKey === todayKey && typeof parsed.dayCount === 'number' ? parsed.dayCount : 0,
+      weekKey,
+      weekCount: parsed.weekKey === weekKey && typeof parsed.weekCount === 'number' ? parsed.weekCount : 0,
+      totalCount: typeof parsed.totalCount === 'number' ? parsed.totalCount : 0,
+    };
+  } catch {
+    return { dayKey: todayKey, dayCount: 0, weekKey, weekCount: 0, totalCount: 0 };
+  }
+}
+
+function recordWebsiteVisit(): VisitStats {
+  const current = readVisitStats();
+  if (hasRecordedCurrentPageVisit) {
+    return current;
+  }
+  hasRecordedCurrentPageVisit = true;
+  const next: VisitStats = {
+    dayKey: current.dayKey,
+    dayCount: current.dayCount + 1,
+    weekKey: current.weekKey,
+    weekCount: current.weekCount + 1,
+    totalCount: current.totalCount + 1,
+  };
+  try {
+    window.localStorage.setItem(VISIT_STATS_STORAGE_KEY, JSON.stringify(next));
+  } catch {
+    // Ignore storage quota issues
+  }
+  return next;
+}
+
+function useAnimatedCounter(targetValue: number, durationMs = 650): number {
+  const [displayValue, setDisplayValue] = useState(0);
+  const displayValueRef = useRef(0);
+
+  useEffect(() => {
+    const startValue = displayValueRef.current;
+    if (startValue === targetValue) return;
+    let frameId = 0;
+    const startTime = performance.now();
+
+    const step = (now: number) => {
+      const elapsed = now - startTime;
+      const progress = Math.min(elapsed / durationMs, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      const currentVal = Math.round(startValue + (targetValue - startValue) * eased);
+      displayValueRef.current = currentVal;
+      setDisplayValue(currentVal);
+      if (progress < 1) {
+        frameId = window.requestAnimationFrame(step);
+      }
+    };
+
+    frameId = window.requestAnimationFrame(step);
+    return () => window.cancelAnimationFrame(frameId);
+  }, [targetValue, durationMs]);
+
+  return displayValue;
+}
 
 interface IvhFooterProps {
   onNavigate: (route: AppViewRoute, param?: string) => void;
@@ -17,6 +116,23 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
   onTrackCall,
 }) => {
   const [policyModal, setPolicyModal] = useState<'privacy' | 'terms' | null>(null);
+  const [visitStats, setVisitStats] = useState<VisitStats>(() => readVisitStats());
+
+  useEffect(() => {
+    setVisitStats(recordWebsiteVisit());
+
+    const handleStorageSync = (e: StorageEvent) => {
+      if (e.key === VISIT_STATS_STORAGE_KEY) {
+        setVisitStats(readVisitStats());
+      }
+    };
+    window.addEventListener('storage', handleStorageSync);
+    return () => window.removeEventListener('storage', handleStorageSync);
+  }, []);
+
+  const animatedDayCount = useAnimatedCounter(visitStats.dayCount);
+  const animatedWeekCount = useAnimatedCounter(visitStats.weekCount);
+  const animatedTotalCount = useAnimatedCounter(visitStats.totalCount);
 
   const lineRouteMap: Record<MaterialLineKey, AppViewRoute> = {
     quartz: 'line-quartz',
@@ -198,6 +314,56 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
                   </button>
                 </li>
               </ul>
+            </div>
+
+            {/* Thống kê lượt truy cập website */}
+            <div className="md:col-span-2 lg:col-span-12 pt-8 mt-2 border-t border-white/10">
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="flex items-center justify-between border border-white/10 bg-white/[0.03] px-5 py-4">
+                  <div className="flex items-center gap-3">
+                    <Eye className="w-4 h-4 text-[#B8A99A] shrink-0" />
+                    <div>
+                      <div className="text-[11px] uppercase tracking-[0.18em] text-[#8A8580]">
+                        Lượt truy cập
+                      </div>
+                      <div className="text-[11px] text-[#CFC9C0] mt-0.5">Hôm nay</div>
+                    </div>
+                  </div>
+                  <div className="font-display-arch text-2xl font-medium text-white tabular-nums">
+                    {animatedDayCount.toLocaleString('vi-VN')}
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between border border-white/10 bg-white/[0.03] px-5 py-4">
+                  <div className="flex items-center gap-3">
+                    <CalendarDays className="w-4 h-4 text-[#7D8A96] shrink-0" />
+                    <div>
+                      <div className="text-[11px] uppercase tracking-[0.18em] text-[#8A8580]">
+                        Tuần truy cập
+                      </div>
+                      <div className="text-[11px] text-[#CFC9C0] mt-0.5">Trong tuần</div>
+                    </div>
+                  </div>
+                  <div className="font-display-arch text-2xl font-medium text-white tabular-nums">
+                    {animatedWeekCount.toLocaleString('vi-VN')}
+                  </div>
+                </div>
+
+                <div className="flex items-center justify-between border border-white/10 bg-white/[0.03] px-5 py-4">
+                  <div className="flex items-center gap-3">
+                    <BarChart3 className="w-4 h-4 text-[#1F4D3A] shrink-0" />
+                    <div>
+                      <div className="text-[11px] uppercase tracking-[0.18em] text-[#8A8580]">
+                        Tổng truy cập
+                      </div>
+                      <div className="text-[11px] text-[#CFC9C0] mt-0.5">Tích lũy</div>
+                    </div>
+                  </div>
+                  <div className="font-display-arch text-2xl font-medium text-white tabular-nums">
+                    {animatedTotalCount.toLocaleString('vi-VN')}
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 

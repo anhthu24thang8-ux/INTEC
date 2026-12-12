@@ -295,7 +295,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('products', 'all')}
-            className="p-6 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-4"
+            className="px-5 py-4 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-3.5"
           >
             <Grid className="w-5 h-5 text-[#1F4D3A] shrink-0 mt-0.5" />
             <div>
@@ -309,7 +309,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
           <button
             type="button"
             onClick={() => onNavigate('spaces', 'mat-ban-bep')}
-            className="p-6 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-4"
+            className="px-5 py-4 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-3.5"
           >
             <Layers className="w-5 h-5 text-[#1F4D3A] shrink-0 mt-0.5" />
             <div>
@@ -325,7 +325,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
             onClick={() => {
               document.getElementById('ivh-fabrication-section')?.scrollIntoView({ behavior: 'smooth' });
             }}
-            className="p-6 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-4"
+            className="px-5 py-4 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-3.5"
           >
             <Wrench className="w-5 h-5 text-[#1F4D3A] shrink-0 mt-0.5" />
             <div>
@@ -339,7 +339,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
           <button
             type="button"
             onClick={() => onOpenVisualiserModal('showroom')}
-            className="p-6 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-4"
+            className="px-5 py-4 text-left hover:bg-[#FAF8F5] transition-colors group cursor-pointer flex items-start gap-3.5"
           >
             <MapPin className="w-5 h-5 text-[#1F4D3A] shrink-0 mt-0.5" />
             <div>
@@ -353,8 +353,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION 1 (nth-of-type 3): CAESARSTONE — LỰA CHỌN BỀ MẶT CHO KIẾN TRÚC (3 DÒNG CHÍNH) */}
-      <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <section className="py-8 sm:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
           <div>
             <div className="text-xs uppercase tracking-[0.2em] text-[#8A8580]">
               Thương Hiệu Đối Tác Chủ Lực
