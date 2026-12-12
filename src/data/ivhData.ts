@@ -38,16 +38,16 @@ export const IVH_SETTINGS = {
   foundedYear: '2022',
   hotline: '+84 (028) 7307.8988',
   hotlineHref: 'tel:+842873078988',
-  zaloHref: 'https://zalo.me/02873078988',
+  zaloHref: 'https://zalo.me/4300289332163403565',
   email: 'info@intecvietnamholdings.com.vn',
   officeAddress: '17A Đường số 36, P. Tân Hưng, TP. Hồ Chí Minh',
   factoryAddress: 'Thửa đất 432, Tờ bản đồ 34, Ấp 9, xã Lương Hòa, Tây Ninh',
   defaultSampleLimit: 4,
   socialLinks: [
-    { name: 'Facebook', url: '#facebook-can-xac-nhan', note: '[Cần xác nhận đường dẫn]' },
-    { name: 'Zalo Official', url: 'https://zalo.me/02873078988', note: '[Cần xác nhận OA chính thức]' },
-    { name: 'YouTube', url: '#youtube-can-xac-nhan', note: '[Cần xác nhận đường dẫn]' },
-    { name: 'Instagram', url: '#instagram-can-xac-nhan', note: '[Cần xác nhận đường dẫn]' },
+    { name: 'Facebook', url: 'https://www.facebook.com/intecvietnamholdingsivh', note: '' },
+    { name: 'Zalo Official', url: 'https://zalo.me/4300289332163403565', note: '' },
+    { name: 'YouTube', url: 'https://www.youtube.com/@intecvietnam', note: '' },
+    { name: 'Instagram', url: 'https://www.instagram.com/intec_vietnam_holdings/', note: '' },
   ],
 };
 

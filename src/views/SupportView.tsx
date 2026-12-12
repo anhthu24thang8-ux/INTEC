@@ -347,8 +347,18 @@ export const SupportView: React.FC<SupportViewProps> = ({
                 {/* Social channels pending confirmation */}
                 <div className="p-3 bg-white rounded-lg border border-stone-200 space-y-1">
                   <div className="font-bold text-stone-900 text-xs">Kênh Truyền Thông Chính Thức:</div>
-                  <div className="text-[11px] text-stone-500">
-                    {IVH_SETTINGS.socialLinks.map((s) => `${s.name} (${s.note})`).join(' · ')}
+                  <div className="text-[11px] text-stone-500 flex flex-wrap gap-x-2 gap-y-1">
+                    {IVH_SETTINGS.socialLinks.map((s) => (
+                      <a
+                        key={s.name}
+                        href={s.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="hover:text-stone-900 underline-offset-2 hover:underline"
+                      >
+                        {s.note ? `${s.name} (${s.note})` : s.name}
+                      </a>
+                    ))}
                   </div>
                 </div>
               </div>

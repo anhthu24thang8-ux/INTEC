@@ -378,12 +378,15 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
                 <a
                   key={soc.name}
                   href={soc.url}
+                  target={soc.url.startsWith('#') ? undefined : '_blank'}
+                  rel={soc.url.startsWith('#') ? undefined : 'noopener noreferrer'}
                   onClick={(e) => {
                     if (soc.url.startsWith('#')) e.preventDefault();
                   }}
                   className="hover:text-white transition-colors"
                 >
-                  {soc.name} <span className="opacity-70">{soc.note}</span>
+                  {soc.name}
+                  {soc.note && <span className="opacity-70"> {soc.note}</span>}
                 </a>
               ))}
             </div>
