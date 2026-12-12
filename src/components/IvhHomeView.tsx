@@ -353,8 +353,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION 1 (nth-of-type 3): CAESARSTONE — LỰA CHỌN BỀ MẶT CHO KIẾN TRÚC (3 DÒNG CHÍNH) */}
-      <section className="py-8 sm:py-12 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <section className="py-6 sm:py-8 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-5">
           <div>
             <div className="text-xs uppercase tracking-[0.2em] text-[#8A8580]">
               Thương Hiệu Đối Tác Chủ Lực
@@ -451,8 +451,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION 2 (nth-of-type 4): THƯƠNG HIỆU EGGER & DANH SÁCH CÁC DÒNG SẢN PHẨM */}
-      <section className="py-16 sm:py-20 bg-[#F2EEE7] border-y border-[#E5E0D8]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="py-7 sm:py-10 bg-[#F2EEE7] border-y border-[#E5E0D8]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-2xl">
               <div className="text-xs uppercase tracking-[0.2em] text-[#9A7B5B]">
@@ -518,8 +518,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION 3 (new): THƯƠNG HIỆU HETTICH & DANH SÁCH CÁC DÒNG SẢN PHẨM */}
-      <section className="py-16 sm:py-20 bg-white border-b border-[#E5E0D8]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <section className="py-7 sm:py-10 bg-white border-b border-[#E5E0D8]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div className="max-w-2xl">
               <div className="text-xs uppercase tracking-[0.2em] text-[#5E6266]">
@@ -584,8 +584,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION: KỸ THUẬT GIA CÔNG (h2 updated as requested) */}
-      <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+      <section className="py-7 sm:py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
           <div>
             <div className="text-xs uppercase tracking-[0.2em] text-[#8A8580]">
               Gia Công Chuẩn Nhật &amp; Giải Pháp Không Gian
@@ -684,7 +684,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION: DẢI CHÍNH SÁCH BẢO HÀNH (h2 updated as requested) */}
-      <section className="py-14 bg-white border-b border-[#E5E0D8]">
+      <section className="py-7 sm:py-8 bg-white border-b border-[#E5E0D8]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div className="flex items-start gap-5 max-w-2xl">
             <div className="w-12 h-12 border border-[#1F4D3A] bg-[#FAF8F5] flex items-center justify-center shrink-0">
@@ -711,8 +711,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION: 3 BÀI TIN MỚI NHẤT */}
-      <section className="py-16 sm:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+      <section className="py-7 sm:py-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
           <div>
             <div className="text-xs uppercase tracking-[0.2em] text-[#8A8580]">
               Kiến Thức &amp; Sự Kiện
@@ -776,8 +776,8 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       </section>
 
       {/* SECTION MỚI: BẢN ĐỒ CẬP NHẬT HỆ THỐNG ĐẠI LÝ & ĐIỂM TRƯNG BÀY CỦA IVH */}
-      <section id="ivh-dealer-map" className="py-16 sm:py-24 bg-[#F2EEE7] border-t border-[#E5E0D8]">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <section id="ivh-dealer-map" className="py-7 sm:py-10 bg-[#F2EEE7] border-t border-[#E5E0D8]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
             <div>
               <div className="text-xs uppercase tracking-[0.2em] text-[#8A8580]">

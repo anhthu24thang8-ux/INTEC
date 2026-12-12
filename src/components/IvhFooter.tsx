@@ -144,9 +144,9 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
 
   return (
     <>
-      <footer className="bg-[#1E1E1E] text-[#E6E1D9] border-t border-[#33302B] pb-20 lg:pb-0">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-12 border-b border-white/10">
+      <footer className="bg-[#1E1E1E] text-[#E6E1D9] border-t border-[#33302B] pb-16 lg:pb-0">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-6 pb-7 border-b border-white/10">
             {/* Brand + Addresses */}
             <div className="lg:col-span-4 space-y-4">
               <div>
@@ -191,7 +191,7 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
             <div className="lg:col-span-2 space-y-3">
               <h3 className="text-[11px] uppercase tracking-[0.18em] text-[#8A8580]">Sản phẩm</h3>
               <ul className="space-y-2 text-xs">
-                {FIVE_MATERIAL_LINES.map((line) => (
+                {FIVE_MATERIAL_LINES.filter((line) => line.key !== 'slate-lite').map((line) => (
                   <li key={line.key}>
                     <button
                       type="button"
@@ -317,7 +317,7 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
             </div>
 
             {/* Thống kê lượt truy cập website */}
-            <div className="md:col-span-2 lg:col-span-12 pt-8 mt-2 border-t border-white/10">
+            <div className="md:col-span-2 lg:col-span-12 pt-5 mt-1 border-t border-white/10">
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <div className="flex items-center justify-between border border-white/10 bg-white/[0.03] px-5 py-4">
                   <div className="flex items-center gap-3">
@@ -368,7 +368,7 @@ export const IvhFooter: React.FC<IvhFooterProps> = ({
           </div>
 
           {/* Bottom Bar: Copyright, Social Links [Cần xác nhận], Policies */}
-          <div className="pt-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[11px] text-[#8A8580]">
+          <div className="pt-5 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-[11px] text-[#8A8580]">
             <div>
               © {new Date().getFullYear()} INTEC VIETNAM HOLDINGS (IVH). Cấu trúc đa ngôn ngữ sẵn sàng mở rộng bản tiếng Anh (EN).
             </div>
