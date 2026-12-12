@@ -36,28 +36,28 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
   const companySlides = [
     {
-      image: '/assets/aistudio/image_46f63a56.png',
+      image: '/images/image_46f63a56.png',
       badge: 'Trụ sở chính & Flagship Showroom IVH',
       title: 'Tòa Nhà IVH Caesarstone – 17A Đường Số 36',
       address: '17A Đường số 36, P. Tân Hưng, Quận 7, TP. Hồ Chí Minh',
       description: 'Tòa nhà kiến trúc góc phố hiện đại với showroom trưng bày hơn 120 mẫu slab đá Caesarstone Quartz, đá nung kết Porcelain khổ lớn và thư viện vật liệu 1:1.'
     },
     {
-      image: '/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg',
+      image: '/images/stone_factory_cnc_craft_1794475091629.jpg',
       badge: 'Xưởng Gia Công Cơ Khí Chính Xác',
       title: 'Nhà Máy Công Nghệ Cao IVH Tây Ninh',
       address: 'Thửa đất 432, Tờ bản đồ 34, Ấp 9, xã Lương Hòa, Tây Ninh',
       description: 'Quy mô hiện đại trang bị máy cắt cầu 5 trục CNC Prism-55, máy mài mòi nước 45° tự động và đội ngũ thợ đào tạo trực tiếp tại Nhật Bản.'
     },
     {
-      image: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+      image: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
       badge: 'Không Gian Trải Nghiệm Mẫu 1:1',
       title: 'Không Gian Bếp Mẫu & Đảo Bếp Cao Cấp',
       address: 'Khu vực trưng bày thực tế tại Showroom Quận 7',
       description: 'Module hoàn thiện mặt đá thạch anh Caesarstone ghép mòi 45° không vết nối, khoét chậu âm và bếp từ phẳng mặt tuyệt đối.'
     },
     {
-      image: '/src/assets/images/project_penthouse_wall_1794475093100.jpg',
+      image: '/images/project_penthouse_wall_1794475093100.jpg',
       badge: 'Công Trình Hoàn Thiện Tiêu Biểu',
       title: 'Vách Đá Nung Kết Khổ Lớn Bookmatched',
       address: 'Dự án Căn hộ Penthouse The Metropole Thủ Thiêm',
@@ -159,7 +159,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
         {/* Background Image / Video Poster */}
         <div className="absolute inset-0 z-0">
           <img
-            src="/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg"
+            src="/images/hero_luxury_stone_kitchen_1794475091639.jpg"
             alt="Công trình biệt thự cao cấp hoàn thiện đá Caesarstone bởi IVH"
             referrerPolicy="no-referrer"
             className="w-full h-full object-cover filter brightness-[0.68] scale-100 transition-transform duration-1000"
@@ -938,7 +938,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             {/* Interactive Video Player */}
             <div className="lg:col-span-7 rounded-xl overflow-hidden border border-stone-800 relative bg-black aspect-video shadow-2xl flex items-center justify-center group">
               <img
-                src="/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg"
+                src="/images/stone_factory_cnc_craft_1794475091629.jpg"
                 alt="Video quy trình gia công xưởng đá chuẩn Nhật của IVH"
                 className={`w-full h-full object-cover transition-opacity duration-300 ${
                   isPlayingFactoryVideo ? 'opacity-90' : 'opacity-60'

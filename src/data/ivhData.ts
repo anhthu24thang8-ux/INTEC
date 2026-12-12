@@ -62,8 +62,8 @@ export const FIVE_MATERIAL_LINES: MaterialLineMeta[] = [
     intro: 'Đá thạch anh nhân tạo cao cấp do IVH phân phối độc quyền tại Việt Nam, cân bằng vẻ đẹp vân đá và độ bền cho không gian bếp.',
     overviewConfirmationNote: 'Mô tả kỹ thuật chi tiết và quan hệ bộ sưu tập chi tiết [Cần xác nhận từ Intec].',
     heroHeadline: 'Quartz Caesarstone — Đá Thạch Anh Phân Phối Độc Quyền Bởi IVH',
-    heroImage: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
-    cardImage: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    heroImage: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    cardImage: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
     benefits: [
       { icon: 'shield', title: 'Bề mặt không xốp', detail: 'Hạn chế thấm ố nước sốt, cà phê' },
       { icon: 'leaf', title: 'Đồng nhất thẩm mỹ', detail: 'Vân đá thiết kế tinh xảo xuyên khối' },
@@ -97,8 +97,8 @@ export const FIVE_MATERIAL_LINES: MaterialLineMeta[] = [
     intro: 'Bề mặt nung kết nhiệt độ cao, kháng tia UV và chịu nhiệt tốt cho cả bếp trong nhà lẫn khu vực ngoài trời.',
     overviewConfirmationNote: 'Thông số xuất xứ và thương hiệu nung kết cụ thể [Cần xác nhận từ Intec].',
     heroHeadline: 'Đá Nung Kết Porcelain — Chịu Nhiệt & Bền Bỉ Trong Nhà – Ngoài Trời',
-    heroImage: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
-    cardImage: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    heroImage: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    cardImage: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
     benefits: [
       { icon: 'flame', title: 'Chịu nhiệt trực tiếp', detail: 'Ổn định trước nguồn nhiệt cao trong bếp' },
       { icon: 'shield', title: 'Kháng tia UV', detail: 'Giữ màu bền lâu khi dùng ngoài trời' },
@@ -132,8 +132,8 @@ export const FIVE_MATERIAL_LINES: MaterialLineMeta[] = [
     intro: 'Tấm đá nung kết khổ cực đại thiết kế cho sảnh thông tầng, vách bookmatched, sàn nhà và mặt tiền kiến trúc.',
     overviewConfirmationNote: 'Quan hệ thương hiệu giữa Lioli và các dòng Porcelain khác [Cần xác nhận từ Intec].',
     heroHeadline: 'Lioli — Tấm Khổ Cực Đại Cho Không Gian Kiến Trúc Liền Mạch',
-    heroImage: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
-    cardImage: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    heroImage: '/images/lioli_large_format_wall_1796980689297.jpg',
+    cardImage: '/images/commercial_facade_showroom_1796980690539.jpg',
     benefits: [
       { icon: 'maximize', title: 'Khổ tấm cực đại', detail: 'Giảm tối đa đường ron cắt ghép' },
       { icon: 'shield', title: 'Vân Bookmatched', detail: 'Ghép vân đối xứng liên tục cho vách lớn' },
@@ -167,8 +167,8 @@ export const FIVE_MATERIAL_LINES: MaterialLineMeta[] = [
     intro: 'Tấm đá phiến tự nhiên bóc tách siêu mỏng nhẹ công nghệ Đức, uốn cong linh hoạt cho vách cong, cột tròn và mặt dựng.',
     overviewConfirmationNote: 'Thông số lớp phủ ngoài trời & giới hạn uốn cong từng mã [Cần xác nhận từ Intec].',
     heroHeadline: 'Slate Lite — Đá Phiến Tự Nhiên Siêu Mỏng Linh Hoạt',
-    heroImage: '/src/assets/images/project_penthouse_wall_1794475093100.jpg',
-    cardImage: '/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg',
+    heroImage: '/images/project_penthouse_wall_1794475093100.jpg',
+    cardImage: '/images/stone_factory_cnc_craft_1794475091629.jpg',
     benefits: [
       { icon: 'feather', title: 'Siêu mỏng & nhẹ', detail: 'Giảm tải trọng kết cấu khi ốp cao' },
       { icon: 'maximize', title: 'Uốn cong linh hoạt', detail: 'Ôm sát bề mặt trụ tròn và vách cong' },
@@ -202,8 +202,8 @@ export const FIVE_MATERIAL_LINES: MaterialLineMeta[] = [
     intro: 'Ván gỗ công nghiệp cao cấp Châu Âu đồng bộ hoàn hảo giữa hệ tủ bếp, vách ốp và bề mặt đá trong không gian kiến trúc.',
     overviewConfirmationNote: 'Cốt ván, mã màu tồn kho Việt Nam & chuẩn phát thải [Cần xác nhận từ Intec].',
     heroHeadline: 'Ván Gỗ Egger — Sắc Gỗ Châu Âu Đồng Bộ Không Gian Nội Thất',
-    heroImage: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
-    cardImage: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    heroImage: '/images/luxury_bathroom_vanity_1796980689034.jpg',
+    cardImage: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
     benefits: [
       { icon: 'leaf', title: 'Bề mặt đồng bộ vân', detail: 'Chạm xúc giác chân thực vân gỗ & matte' },
       { icon: 'shield', title: 'Chống bám vân tay', detail: 'Dòng PerfectSense mịn cho cánh tủ lớn' },
@@ -270,21 +270,21 @@ export const PROCESSING_3_STEPS = [
     title: 'Đo Đạc Laser 3D & Shop Drawing',
     description:
       'Kỹ thuật viên IVH khảo sát công trình bằng thiết bị đo laser chính xác từng milimet và lập bản vẽ gia công chi tiết trước khi cắt tấm.',
-    image: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    image: '/images/commercial_facade_showroom_1796980690539.jpg',
   },
   {
     step: '02',
     title: 'Cắt CNC 5 Trục Tại Nhà Máy Tây Ninh',
     description:
       'Gia công mòi nước 45°, khoét chậu âm bàn và bo góc R chống nứt trên dây chuyền CNC 5 trục làm mát bằng nước khép kín.',
-    image: '/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg',
+    image: '/images/stone_factory_cnc_craft_1794475091629.jpg',
   },
   {
     step: '03',
     title: 'Hoàn Thiện Thủ Công Chuẩn Nhật Bản',
     description:
       'Đội ngũ thợ được đào tạo tại Việt Nam và Nhật Bản ép keo đồng chất giấu mí nối, đánh bóng cạnh và nghiệm thu bàn giao tận công trình.',
-    image: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    image: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
   },
 ];
 

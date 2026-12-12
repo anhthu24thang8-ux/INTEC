@@ -79,7 +79,7 @@ export const AboutView: React.FC<AboutViewProps> = ({
         <div className="lg:col-span-6 space-y-4">
           <div className="rounded-2xl overflow-hidden border border-stone-200 shadow-xl relative group h-[380px] bg-stone-900">
             <img
-              src="/assets/aistudio/image_46f63a56.png"
+              src="/images/image_46f63a56.png"
               alt="Tòa nhà trụ sở & showroom IVH Caesarstone tại 17A Đường số 36, Quận 7, TP.HCM"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"

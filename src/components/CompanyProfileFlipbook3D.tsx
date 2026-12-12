@@ -105,7 +105,7 @@ export const CompanyProfileFlipbook3D: React.FC<CompanyProfileFlipbook3DProps> =
         <div className="h-full w-full bg-gradient-to-br from-[#07221c] via-[#0d3b30] to-[#041410] text-white p-7 sm:p-9 flex flex-col justify-between relative overflow-hidden select-none">
           {/* Subtle luxury architectural background */}
           <img
-            src="/assets/aistudio/image_46f63a56.png"
+            src="/images/image_46f63a56.png"
             alt="Tòa nhà IVH Caesarstone"
             className="absolute inset-0 w-full h-full object-cover opacity-20 mix-blend-luminosity"
           />
@@ -168,7 +168,7 @@ export const CompanyProfileFlipbook3D: React.FC<CompanyProfileFlipbook3DProps> =
           <div className="space-y-4 my-auto py-2">
             <div className="rounded-xl overflow-hidden border border-stone-200 h-44 relative shadow-sm">
               <img
-                src="/assets/aistudio/image_46f63a56.png"
+                src="/images/image_46f63a56.png"
                 alt="Trụ sở IVH Caesarstone Quận 7"
                 className="w-full h-full object-cover"
               />
@@ -285,7 +285,7 @@ export const CompanyProfileFlipbook3D: React.FC<CompanyProfileFlipbook3DProps> =
           <div className="space-y-3.5 my-auto py-2">
             <div className="rounded-xl overflow-hidden border border-stone-200 h-44 relative shadow-sm">
               <img
-                src="/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg"
+                src="/images/stone_factory_cnc_craft_1794475091629.jpg"
                 alt="Nhà máy gia công CNC chuẩn Nhật"
                 className="w-full h-full object-cover"
               />
@@ -403,7 +403,7 @@ export const CompanyProfileFlipbook3D: React.FC<CompanyProfileFlipbook3DProps> =
             <div className="grid grid-cols-2 gap-2.5">
               <div className="rounded-lg overflow-hidden border border-stone-200 h-32 relative">
                 <img
-                  src="/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg"
+                  src="/images/hero_luxury_stone_kitchen_1794475091639.jpg"
                   alt="Không gian bếp cao cấp"
                   className="w-full h-full object-cover"
                 />
@@ -413,7 +413,7 @@ export const CompanyProfileFlipbook3D: React.FC<CompanyProfileFlipbook3DProps> =
               </div>
               <div className="rounded-lg overflow-hidden border border-stone-200 h-32 relative">
                 <img
-                  src="/src/assets/images/project_penthouse_wall_1794475093100.jpg"
+                  src="/images/project_penthouse_wall_1794475093100.jpg"
                   alt="Vách đá Bookmatched"
                   className="w-full h-full object-cover"
                 />

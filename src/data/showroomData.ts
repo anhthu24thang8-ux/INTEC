@@ -115,8 +115,8 @@ export const BRAND_LINES: Record<BrandLineId, BrandLineConfig> = {
       EN: 'Explore Quartz',
       VI: 'Khám phá Quartz',
     },
-    heroImage: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
-    cardImage: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    heroImage: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    cardImage: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
     benefits: [
       {
         iconKey: 'shield',
@@ -198,8 +198,8 @@ export const BRAND_LINES: Record<BrandLineId, BrandLineConfig> = {
       EN: 'Explore Porcelain',
       VI: 'Khám phá Porcelain',
     },
-    heroImage: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
-    cardImage: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    heroImage: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    cardImage: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
     benefits: [
       {
         iconKey: 'flame',
@@ -281,8 +281,8 @@ export const BRAND_LINES: Record<BrandLineId, BrandLineConfig> = {
       EN: 'Explore Lioli',
       VI: 'Khám phá Lioli',
     },
-    heroImage: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
-    cardImage: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    heroImage: '/images/lioli_large_format_wall_1796980689297.jpg',
+    cardImage: '/images/commercial_facade_showroom_1796980690539.jpg',
     benefits: [
       {
         iconKey: 'maximize',
@@ -352,8 +352,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Bathroom', 'Wall'],
     slabSize: '3340 × 1640 mm',
     thickness: '20 mm / 30 mm',
-    imageSwatch: '/src/assets/images/product_quartz_calacatta_1794475092279.jpg',
-    imageRoom: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    imageSwatch: '/images/product_quartz_calacatta_1794475092279.jpg',
+    imageRoom: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
     description: {
       EN: 'Silky white mineral canvas traced with delicate blue-grey feather veining for calm kitchens.',
       VI: 'Nền trắng ngọc ngà điểm xuyết những dải vân khói mềm mại thanh lịch.',
@@ -371,8 +371,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Wall', 'Commercial'],
     slabSize: '3340 × 1640 mm',
     thickness: '20 mm',
-    imageSwatch: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
-    imageRoom: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    imageSwatch: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    imageRoom: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
     description: {
       EN: 'Broad, sculptural grey veins accented with subtle copper-gold undertones across a pure white base.',
       VI: 'Đường vân bản rộng viền đồng tinh tế trên nền thạch anh trắng thuần khiết.',
@@ -390,8 +390,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Bathroom', 'Commercial'],
     slabSize: '3050 × 1440 mm',
     thickness: '20 mm',
-    imageSwatch: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
-    imageRoom: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    imageSwatch: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    imageRoom: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
     description: {
       EN: 'Soft white cloud-like tonal movement with a low-sheen tactile concrete finish.',
       VI: 'Sắc trắng sương mờ mang hơi thở bê tông kiến trúc đương đại.',
@@ -409,8 +409,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Bathroom', 'Wall'],
     slabSize: '3050 × 1440 mm',
     thickness: '20 mm',
-    imageSwatch: '/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg',
-    imageRoom: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
+    imageSwatch: '/images/stone_factory_cnc_craft_1794475091629.jpg',
+    imageRoom: '/images/luxury_bathroom_vanity_1796980689034.jpg',
     description: {
       EN: 'Velvety ebony base traversed by crisp cream veining for sculptural islands and bar counters.',
       VI: 'Nền đen sâu thẳm đan xen sợi vân kem tương phản sắc nét.',
@@ -428,8 +428,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Outdoor', 'Wall', 'Bathroom'],
     slabSize: '3200 × 1600 mm',
     thickness: '12 mm',
-    imageSwatch: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
-    imageRoom: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
+    imageSwatch: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    imageRoom: '/images/luxury_bathroom_vanity_1796980689034.jpg',
     description: {
       EN: 'Sculpted relief texture with delicate warm limestone veining built for indoor-outdoor continuity.',
       VI: 'Bề mặt điêu khắc nổi nhẹ nhàng cho cả phòng tắm lẫn bếp ngoài trời.',
@@ -447,8 +447,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Outdoor', 'Floor'],
     slabSize: '3200 × 1600 mm',
     thickness: '12 mm / 20 mm',
-    imageSwatch: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
-    imageRoom: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    imageSwatch: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    imageRoom: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
     description: {
       EN: 'Cool slate-blue mineral surface with a velvety leather finish engineered for thermal shock immunity.',
       VI: 'Sắc xám xanh lạnh bề mặt da thuộc mờ mịn, kháng tia UV toàn phần.',
@@ -466,8 +466,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Kitchen', 'Wall', 'Commercial'],
     slabSize: '3200 × 1600 mm',
     thickness: '12 mm',
-    imageSwatch: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
-    imageRoom: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    imageSwatch: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    imageRoom: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
     description: {
       EN: 'Subtle metallic sheen over dark anodized iron tones, catching architectural daylight.',
       VI: 'Ánh kim tinh tế trên nền tối hiện đại, bắt sáng kiến trúc đầy chiều sâu.',
@@ -485,8 +485,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Outdoor', 'Wall', 'Floor'],
     slabSize: '3200 × 1600 mm',
     thickness: '12 mm',
-    imageSwatch: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
-    imageRoom: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    imageSwatch: '/images/lioli_large_format_wall_1796980689297.jpg',
+    imageRoom: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
     description: {
       EN: 'Architectural wood-grain porcelain impervious to moisture, sunlight, and high ambient heat.',
       VI: 'Vân gỗ kiến trúc trên cốt đá nung kết chống ẩm và tia UV vĩnh viễn.',
@@ -504,8 +504,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Wall', 'Floor', 'Outdoor', 'Commercial'],
     slabSize: '3200 × 1600 mm',
     thickness: '9 mm / 15 mm',
-    imageSwatch: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
-    imageRoom: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
+    imageSwatch: '/images/lioli_large_format_wall_1796980689297.jpg',
+    imageRoom: '/images/lioli_large_format_wall_1796980689297.jpg',
     description: {
       EN: 'Monumental vein-cut travertine pattern in warm bronze tones for bookmatched lobby walls.',
       VI: 'Vân travertine tông đồng ấm áp dành cho vách thông tầng Bookmatched.',
@@ -523,8 +523,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Wall', 'Floor', 'Bathroom', 'Commercial'],
     slabSize: '3200 × 1600 mm',
     thickness: '12 mm / 15 mm',
-    imageSwatch: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
-    imageRoom: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    imageSwatch: '/images/luxury_bathroom_vanity_1796980689034.jpg',
+    imageRoom: '/images/commercial_facade_showroom_1796980690539.jpg',
     description: {
       EN: 'Ultra-large format Statuario slab reducing joint lines across floors and gallery walls.',
       VI: 'Tấm khổ cực đại giảm tối đa mạch ghép trên sàn và vách phòng tắm lớn.',
@@ -542,8 +542,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Wall', 'Floor', 'Outdoor', 'Commercial'],
     slabSize: '2400 × 1200 mm',
     thickness: '6 mm / 9 mm',
-    imageSwatch: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
-    imageRoom: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
+    imageSwatch: '/images/commercial_facade_showroom_1796980690539.jpg',
+    imageRoom: '/images/lioli_large_format_wall_1796980689297.jpg',
     description: {
       EN: 'Monolithic earthy umber porcelain crafted for building facades and bespoke furniture.',
       VI: 'Tông nâu đất nguyên khối chuyên dụng cho mặt dựng và nội thất tủ kệ.',
@@ -561,8 +561,8 @@ export const SURFACE_SWATCHES: SurfaceSwatch[] = [
     applications: ['Wall', 'Outdoor', 'Commercial'],
     slabSize: '3200 × 1600 mm',
     thickness: '9 mm / 12 mm',
-    imageSwatch: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
-    imageRoom: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    imageSwatch: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    imageRoom: '/images/commercial_facade_showroom_1796980690539.jpg',
     description: {
       EN: 'Weathered bronze-oxide metal texture engineered for architectural cladding and reception desks.',
       VI: 'Hiệu ứng đồng oxy hóa kiến trúc cho mặt tiền và quầy lễ tân.',
@@ -582,7 +582,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'Thảo Điền, TP.HCM',
     swatchCode: '5140 Dreamy Carrara',
     aspectClass: 'aspect-[4/3]',
-    image: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    image: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
   },
   {
     id: 'gal-2',
@@ -595,7 +595,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'Thủ Thiêm, TP.HCM',
     swatchCode: 'L-801 Travertino Bronzo',
     aspectClass: 'aspect-[3/4]',
-    image: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
+    image: '/images/lioli_large_format_wall_1796980689297.jpg',
   },
   {
     id: 'gal-3',
@@ -608,7 +608,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'Cam Ranh Peninsula',
     swatchCode: '412 Archetta Leather',
     aspectClass: 'aspect-[16/10]',
-    image: '/src/assets/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
+    image: '/images/caesarstone_porcelain_outdoor_1796980688978.jpg',
   },
   {
     id: 'gal-4',
@@ -621,7 +621,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'Phú Mỹ Hưng, Q.7',
     swatchCode: '508 Isobellia Sculpted',
     aspectClass: 'aspect-[4/5]',
-    image: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
+    image: '/images/luxury_bathroom_vanity_1796980689034.jpg',
   },
   {
     id: 'gal-5',
@@ -634,7 +634,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'District 7, HCMC',
     swatchCode: 'L-910 Statuario Architectural',
     aspectClass: 'aspect-[4/3]',
-    image: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    image: '/images/commercial_facade_showroom_1796980690539.jpg',
   },
   {
     id: 'gal-6',
@@ -647,7 +647,7 @@ export const GALLERY_PROJECTS: GalleryPhotoItem[] = [
     location: 'Quận 1, TP.HCM',
     swatchCode: 'L-725 Pietra Umber',
     aspectClass: 'aspect-[4/3]',
-    image: '/src/assets/images/project_penthouse_wall_1794475093100.jpg',
+    image: '/images/project_penthouse_wall_1794475093100.jpg',
   },
 ];
 
@@ -665,7 +665,7 @@ export const SEARCH_ARTICLES: EditorialArticleItem[] = [
       EN: 'Comparing thermal resilience, indoor-outdoor versatility, and tactile edge profiles across both collections.',
       VI: 'So sánh khả năng chịu nhiệt, ứng dụng trong/ngoài trời và quy cách gia công cạnh.',
     },
-    image: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    image: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
   },
   {
     id: 'art-porcelain-finishes',
@@ -680,7 +680,7 @@ export const SEARCH_ARTICLES: EditorialArticleItem[] = [
       EN: 'How kiln-fired surface reliefs transform outdoor kitchens and bathroom wet zones.',
       VI: 'Cách bề mặt nung kết tạo chiều sâu xúc giác cho bếp ngoài trời và phòng tắm.',
     },
-    image: '/src/assets/images/porcelain_sculpted_swatch_1796980687837.jpg',
+    image: '/images/porcelain_sculpted_swatch_1796980687837.jpg',
   },
   {
     id: 'art-lioli-large-format',
@@ -695,6 +695,6 @@ export const SEARCH_ARTICLES: EditorialArticleItem[] = [
       EN: 'Reducing joint lines and achieving continuous bookmatched stone veins at full ceiling height.',
       VI: 'Giảm tối đa mạch ghép và tạo bức tranh vân đối xứng toàn chiều cao trần.',
     },
-    image: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
+    image: '/images/lioli_large_format_wall_1796980689297.jpg',
   },
 ];

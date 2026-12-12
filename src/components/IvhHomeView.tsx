@@ -57,28 +57,28 @@ const EGGER_PRODUCT_LINES = [
   {
     code: 'EGGER-01',
     name: 'Egger Eurodekor (MFC / MDF Chống Ẩm)',
-    image: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    image: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
     desc: 'Tấm ván phủ Melamine chuẩn E1 châu Âu, đa dạng vân gỗ sồi, óc chó và màu đơn sắc trung tính cho tủ bếp và tủ áo.',
     specs: 'Ứng dụng: Thùng tủ, cánh tủ nội thất, văn phòng',
   },
   {
     code: 'EGGER-02',
     name: 'Egger Feelwood (Vân Gỗ Đồng Bộ)',
-    image: '/src/assets/images/project_penthouse_wall_1794475093100.jpg',
+    image: '/images/project_penthouse_wall_1794475093100.jpg',
     desc: 'Bề mặt dập nổi đồng bộ theo thớ gỗ (Synchronized Pore), mang lại cảm giác chạm chân thực như gỗ tự nhiên.',
     specs: 'Ứng dụng: Cánh tủ bếp cao cấp, vách ốp phòng khách',
   },
   {
     code: 'EGGER-03',
     name: 'Egger Laminate & PerfectSense',
-    image: '/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg',
+    image: '/images/hero_luxury_stone_kitchen_1794475091639.jpg',
     desc: 'Bề mặt mờ chống bám vân tay hoặc bóng gương sắc nét, kháng trầy xước và dễ vệ sinh hàng ngày.',
     specs: 'Ứng dụng: Cánh tủ, mặt bàn làm việc, quầy lễ tân',
   },
   {
     code: 'EGGER-04',
     name: 'Egger Compact Laminate',
-    image: '/src/assets/images/commercial_facade_showroom_1796980690539.jpg',
+    image: '/images/commercial_facade_showroom_1796980690539.jpg',
     desc: 'Tấm lõi đặc chịu ẩm cao, độ bền cơ học vượt trội cho vách ngăn khu vực ẩm ướt và mặt bàn thương mại.',
     specs: 'Ứng dụng: Bàn café, nhà hàng, vách phòng thay đồ [Cần xác nhận độ dày nhập khẩu]',
   },
@@ -88,28 +88,28 @@ const HETTICH_PRODUCT_LINES = [
   {
     code: 'HETTICH-01',
     name: 'Bản Lề Giảm Chấn Sensys',
-    image: '/src/assets/images/caesarstone_quartz_kitchen_1796980688586.jpg',
+    image: '/images/caesarstone_quartz_kitchen_1796980688586.jpg',
     desc: 'Dòng bản lề cao cấp tích hợp giảm chấn Silent System góc đóng rộng, giúp cánh tủ đóng mở êm ái và ổn định lâu dài.',
     specs: '[Cần xác nhận mã góc mở & tải trọng phân phối tại IVH]',
   },
   {
     code: 'HETTICH-02',
     name: 'Hệ Ngăn Kéo AvanTech YOU & InnoTech Atira',
-    image: '/src/assets/images/luxury_bathroom_vanity_1796980689034.jpg',
+    image: '/images/luxury_bathroom_vanity_1796980689034.jpg',
     desc: 'Thành hộp ngăn kéo kim loại thanh mảnh, thiết kế đồng bộ tối giản, hỗ trợ tùy biến màu sắc và phụ kiện chia khay.',
     specs: '[Cần xác nhận kích thước chiều sâu & chiều cao thành hộp]',
   },
   {
     code: 'HETTICH-03',
     name: 'Ray Trượt Âm Quadro',
-    image: '/src/assets/images/stone_factory_cnc_craft_1794475091629.jpg',
+    image: '/images/stone_factory_cnc_craft_1794475091629.jpg',
     desc: 'Cơ cấu ray bi thép giấu kín dưới đáy ngăn kéo, trượt nhẹ ngay cả khi chứa bộ nồi chảo hoặc chén đĩa nặng.',
     specs: '[Cần xác nhận tải trọng 30kg / 50kg / 70kg]',
   },
   {
     code: 'HETTICH-04',
     name: 'Hệ Cánh Trượt WingLine & TopLine',
-    image: '/src/assets/images/lioli_large_format_wall_1796980689297.jpg',
+    image: '/images/lioli_large_format_wall_1796980689297.jpg',
     desc: 'Giải pháp cửa trượt và cửa xếp gấp mượt mà cho tủ quần áo kịch trần và hệ tủ bếp giấu thiết bị.',
     specs: '[Cần xác nhận quy cách hệ ray & cánh tối đa]',
   },
@@ -230,7 +230,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
       {/* 1. HERO VIDEO NỀN CÔNG TRÌNH (<=8s, muted, poster + prefers-reduced-motion) */}
       <section className="relative h-[82vh] min-h-[560px] max-h-[820px] overflow-hidden bg-[#1E1E1E]">
         <img
-          src="/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg"
+          src="/images/hero_luxury_stone_kitchen_1794475091639.jpg"
           alt="Công trình mặt bếp và đảo đá Caesarstone thi công bởi INTEC VIETNAM HOLDINGS"
           referrerPolicy="no-referrer"
           className={`absolute inset-0 w-full h-full object-cover ${
@@ -245,7 +245,7 @@ export const IvhHomeView: React.FC<IvhHomeViewProps> = ({
             loop
             playsInline
             preload="metadata"
-            poster="/src/assets/images/hero_luxury_stone_kitchen_1794475091639.jpg"
+            poster="/images/hero_luxury_stone_kitchen_1794475091639.jpg"
             className="absolute inset-0 w-full h-full object-cover opacity-85"
             aria-hidden="true"
           />
